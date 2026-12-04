@@ -11,7 +11,7 @@ mod basic;
 pub mod traits;
 
 #[path = "../mtds/mod.rs"]
-mod methods;
+mod mtds;
 
 mod failure_reason;
 mod run;

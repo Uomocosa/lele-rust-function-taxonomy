@@ -18,7 +18,7 @@ mod crate_function_index;
 mod roots;
 
 #[path = "../mtds/mod.rs"]
-mod methods;
+mod mtds;
 
 #[derive(Deref)]
 struct ShouldReport(bool);
