@@ -26,8 +26,8 @@ mod tests {
     #[test]
     fn test_usage() {
         assert_eq!(
-            normalize_components(Path::new("crates/x/src/../__methods__/a.rs")),
-            PathBuf::from("crates/x/__methods__/a.rs")
+            normalize_components(Path::new("crates/x/src/../mtds/a.rs")),
+            PathBuf::from("crates/x/mtds/a.rs")
         );
         assert_eq!(
             normalize_components(Path::new("a/./b.rs")),

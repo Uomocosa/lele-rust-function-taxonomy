@@ -10,7 +10,7 @@ mod basic;
 #[path = "__traits__/mod.rs"]
 pub mod traits;
 
-#[path = "../__methods__/mod.rs"]
+#[path = "../mtds/mod.rs"]
 mod methods;
 
 mod failure_reason;

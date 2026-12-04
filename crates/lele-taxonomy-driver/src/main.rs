@@ -17,7 +17,7 @@ mod build_graph;
 mod crate_function_index;
 mod roots;
 
-#[path = "../__methods__/mod.rs"]
+#[path = "../mtds/mod.rs"]
 mod methods;
 
 #[derive(Deref)]
