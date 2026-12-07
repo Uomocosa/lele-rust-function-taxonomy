@@ -10,7 +10,7 @@ clippy:
     cargo clippy --workspace --all-targets --all-features -- -D warnings
 
 fmt:
-    cargo fmt --all -- --check
+    cargo fmt -- --check
 
 test:
     cargo nextest run --workspace --all-targets --all-features
